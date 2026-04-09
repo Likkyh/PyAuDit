@@ -1,0 +1,5 @@
+data/audit.db
+.venv/
+__pycache__/
+*.pyc
+*.pyo

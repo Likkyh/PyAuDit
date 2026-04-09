@@ -1,0 +1,62 @@
+asset_name,asset_type,vendor,product,version,eol_date,location,owner,severity,cve_ids,cvss_score
+SRV-DC01,server,Microsoft,Windows Server 2012 R2,6.3,2023-10-10,Cloud-Azure,IT-Infra,HIGH,CVE-2023-44487,7.5
+SRV-DC02,server,Microsoft,Windows Server 2012 R2,6.3,2023-10-10,Paris-DC1,DevOps,HIGH,CVE-2023-44487,7.5
+SRV-FILE01,server,Microsoft,Windows Server 2008 R2,6.1,2020-01-14,Lyon-DC1,IT-Security,CRITICAL,"CVE-2020-0796,CVE-2017-0144",9.8
+SRV-PRINT01,server,Microsoft,Windows Server 2016,10.0,2027-01-12,Paris-DC2,IT-Security,MEDIUM,CVE-2021-34527,8.8
+SRV-WEB01,server,Microsoft,Windows Server 2019,10.0,2029-01-09,Cloud-Azure,IT-Infra,LOW,,3.1
+SRV-WEB02,server,Microsoft,Windows Server 2022,21H2,2031-10-14,Cloud-Azure,DevOps,NONE,,
+SRV-APP01,server,Microsoft,Windows Server 2019,10.0,2029-01-09,Cloud-AWS,IT-Infra,NONE,,
+SRV-SQL01,server,Microsoft,Windows Server 2022,21H2,2031-10-14,Cloud-AWS,Finance-IT,NONE,,
+SRV-LIN01,server,CentOS,CentOS 7,7.9,2024-06-30,Paris-DC1,IT-Infra,HIGH,CVE-2021-3156,7.8
+SRV-LIN02,server,CentOS,CentOS 6,6.10,2020-11-30,Paris-DC1,IT-Security,CRITICAL,"CVE-2021-3156,CVE-2020-14352",9.8
+SRV-LIN03,server,Ubuntu,Ubuntu 18.04,18.04,2023-04-30,Paris-DC2,HR-IT,MEDIUM,CVE-2022-1292,9.8
+SRV-LIN04,server,Ubuntu,Ubuntu 20.04,20.04,2025-04-30,Cloud-AWS,IT-Infra,LOW,CVE-2022-0847,7.8
+SRV-LIN05,server,Ubuntu,Ubuntu 22.04,22.04,2027-04-30,Cloud-AWS,IT-Security,NONE,,
+SRV-LIN06,server,Debian,Debian 10,10.13,2024-06-30,Cloud-Azure,DevOps,MEDIUM,CVE-2021-33910,5.5
+SRV-LIN07,server,Debian,Debian 11,11.7,2026-06-30,Cloud-Azure,HR-IT,NONE,,
+WEB-APACHE01,software,Apache,Apache,2.4.49,2021-10-04,Remote,IT-Security,CRITICAL,"CVE-2021-41773,CVE-2021-42013",9.8
+WEB-APACHE02,software,Apache,Apache,2.4.50,2021-10-07,Remote,HR-IT,CRITICAL,CVE-2021-42013,9.8
+WEB-APACHE03,software,Apache,Apache,2.4.54,2025-12-31,Lyon-DC1,IT-Infra,LOW,CVE-2022-36760,6.5
+APP-LOG4J01,software,Apache,Log4j,2.14.1,2021-12-10,Paris-DC2,DevOps,CRITICAL,"CVE-2021-44228,CVE-2021-45046",10.0
+APP-LOG4J02,software,Apache,Log4j,2.17.1,2026-12-31,Remote,IT-Network,NONE,,
+WEB-TOMCAT01,software,Apache,Tomcat,9.0.56,2026-12-31,Lyon-DC1,IT-Security,MEDIUM,CVE-2022-25762,8.1
+WEB-NGINX01,software,Nginx,nginx,1.20.1,2026-12-31,Paris-DC2,IT-Network,LOW,CVE-2021-23017,7.7
+WEB-NGINX02,software,Nginx,nginx,1.24.0,2027-12-31,Paris-DC1,IT-Infra,NONE,,
+SSL-OLD01,software,OpenSSL,OpenSSL,1.0.2,2019-12-31,Remote,IT-Infra,CRITICAL,"CVE-2022-0778,CVE-2021-3711",9.8
+SSL-OLD02,software,OpenSSL,OpenSSL,1.1.0,2019-09-11,Lyon-DC1,IT-Network,HIGH,CVE-2022-0778,7.5
+SSL-OK01,software,OpenSSL,OpenSSL,3.0.7,2028-09-01,Cloud-AWS,IT-Network,NONE,,
+SSL-OK02,software,OpenSSL,OpenSSL,3.1.1,2029-03-14,Paris-DC1,DevOps,NONE,,
+PHP-OLD01,software,PHP,PHP,7.4,2022-11-28,Remote,HR-IT,HIGH,"CVE-2022-31625,CVE-2022-31626",8.1
+PHP-OLD02,software,PHP,PHP,8.0,2023-11-26,Paris-DC1,Finance-IT,MEDIUM,CVE-2022-37454,9.8
+PHP-OK01,software,PHP,PHP,8.2.0,2027-12-31,Paris-DC1,HR-IT,NONE,,
+DB-MYSQL01,database,Oracle,MySQL,5.7.39,2023-10-31,Lyon-DC1,DevOps,HIGH,CVE-2023-21980,6.8
+DB-MYSQL02,database,Oracle,MySQL,8.0.33,2028-04-30,Cloud-AWS,IT-Network,LOW,CVE-2023-21912,4.9
+DB-PGSQL01,database,PostgreSQL,PostgreSQL,14.5,2026-11-12,Cloud-AWS,IT-Security,NONE,,
+DB-MSSQL01,database,Microsoft,SQL Server 2012,11.0,2022-07-12,Cloud-Azure,IT-Infra,CRITICAL,CVE-2022-29143,8.8
+DB-MSSQL02,database,Microsoft,SQL Server 2019,15.0,2030-01-08,Paris-DC1,DevOps,NONE,,
+RTR-CORE01,network,Cisco,IOS XE,16.9.1,2025-01-01,Paris-DC2,IT-Network,HIGH,CVE-2023-20198,10.0
+RTR-CORE02,network,Cisco,IOS XE,17.9.3,2027-12-31,Paris-DC1,IT-Security,NONE,,
+SW-ACCESS01,network,Cisco,Catalyst IOS,15.2.7,2023-01-01,Paris-DC1,Finance-IT,MEDIUM,CVE-2021-1547,5.5
+SW-ACCESS02,network,Aruba,ArubaOS,8.10.0,2027-06-01,Lyon-DC1,Finance-IT,NONE,,
+FW-MAIN01,network,Fortinet,FortiOS,6.4.8,2024-09-30,Cloud-Azure,IT-Network,CRITICAL,"CVE-2022-42475,CVE-2023-27997",9.8
+FW-MAIN02,network,Fortinet,FortiOS,7.4.1,2027-09-01,Paris-DC2,IT-Network,LOW,CVE-2023-36553,4.8
+VPN-GW01,network,Palo Alto,PAN-OS,9.1.11,2024-03-31,Lyon-DC1,IT-Security,CRITICAL,"CVE-2022-0028,CVE-2021-3064",9.8
+VPN-GW02,network,Palo Alto,PAN-OS,11.0.1,2027-09-30,Cloud-Azure,IT-Network,NONE,,
+WS-FINANCE01,workstation,Microsoft,Windows 10,21H2,2024-06-11,Cloud-Azure,DevOps,MEDIUM,CVE-2023-36874,7.8
+WS-FINANCE02,workstation,Microsoft,Windows 11,22H2,2025-10-14,Cloud-Azure,IT-Infra,NONE,,
+WS-IT01,workstation,Microsoft,Windows 10,22H2,2025-10-14,Cloud-AWS,DevOps,LOW,CVE-2023-44487,5.3
+WS-IT02,workstation,Apple,macOS Ventura,13.5,2026-12-31,Paris-DC2,HR-IT,NONE,,
+WS-HR01,workstation,Microsoft,Windows 10,1909,2022-05-10,Cloud-Azure,IT-Security,HIGH,CVE-2022-30190,7.8
+NAS-MAIN01,storage,NetApp,ONTAP,9.11.1,2027-01-01,Paris-DC2,Finance-IT,NONE,,
+BACKUP-SRV01,software,Veeam,Veeam Backup,11.0,2026-01-01,Remote,IT-Network,HIGH,CVE-2023-27532,7.5
+BACKUP-SRV02,software,Veeam,Veeam Backup,12.0,2028-01-01,Cloud-Azure,DevOps,NONE,,
+MON-ZABBIX01,software,Zabbix,Zabbix,5.4.0,2023-06-30,Cloud-AWS,IT-Security,MEDIUM,CVE-2022-23134,5.3
+MON-GRAFANA01,software,Grafana,Grafana,9.3.2,2026-12-31,Cloud-Azure,IT-Network,LOW,CVE-2023-1387,7.5
+MGMT-ANSIBLE01,software,Red Hat,Ansible,2.14.1,2025-12-31,Paris-DC1,IT-Security,NONE,,
+MGMT-PUPPET01,software,Puppet,Puppet Enterprise,2021.7,2024-12-31,Paris-DC1,IT-Network,MEDIUM,CVE-2023-1894,6.1
+IDM-KEYCLOAK01,software,Red Hat,Keycloak,20.0.0,2026-12-31,Remote,IT-Network,LOW,CVE-2023-0105,4.3
+IDM-ADFS01,software,Microsoft,AD FS,4.0,2025-10-14,Paris-DC1,IT-Security,MEDIUM,CVE-2023-36557,9.8
+SRV-K8S-MASTER,server,CNCF,Kubernetes,1.28.0,2025-10-28,Cloud-AWS,DevOps,NONE,,
+SRV-K8S-NODE01,server,CNCF,Kubernetes,1.28.0,2025-10-28,Lyon-DC1,IT-Security,NONE,,
+SRV-DOCKER01,software,Docker,Docker Engine,24.0.5,2026-12-31,Cloud-Azure,Finance-IT,NONE,,
+MAIL-EXCHANGE01,server,Microsoft,Exchange Server 2019,15.2.1118,2025-10-14,Remote,DevOps,HIGH,"CVE-2023-36745,CVE-2023-36439",8.0
